@@ -86,7 +86,7 @@ ll solve(){
     for(int i = 1;i <= n;i++){
         dp[i][0] = dp[i - 1][0] + a[i];
         dp[i][1] = dp[i - 1][1] + a[i];
-        dp[i][1] = max(dp[i][1], cht.value(i));
+        dp[i][1] = max(dp[i][1], cht.value_monotone(i));
 
         if(mx > a[i]) continue;
         mx = a[i];
